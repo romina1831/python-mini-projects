@@ -2,9 +2,9 @@
 
 A collection of small Python projects created to practice programming concepts, problem-solving, Object-Oriented Programming, and GUI development.
 
-Each project is maintained as a separate repository with its own README and documentation.
+Each project focuses on different programming concepts, ranging from basic Python programming and command-line applications to Object-Oriented Programming and graphical user interfaces.
 
-##  Projects
+## Projects
 
 ### 🎮 Hangman Game
 
@@ -20,7 +20,7 @@ A command-line Hangman game built with Python using **Object-Oriented Programmin
 * Random Selection
 * Basic OOP Design
 
-**Repository:** `[Hangman Game](https://github.com/romina1831/hangman-game)`
+**Repository:** [Hangman Game](https://github.com/romina1831/hangman-game)
 
 ---
 
@@ -42,7 +42,8 @@ The program allows users to control password length and choose which character t
 
 **Technologies:** Python, `random`, `string`
 
-**Repository:** `[password-generator](https://github.com/romina1831/hangman-game)`
+**Repository:** [Password Generator](https://github.com/romina1831/password-generator)
+
 
 ---
 
@@ -63,14 +64,53 @@ The player plays as X against a computer opponent that can win when possible, bl
 
 **Technologies:** Python, PyQt5, Qt Designer
 
-**Repository:** `[tic-tac-toe game](https://github.com/romina1831/hangman-game)`
+**Repository:** [Tic Tac Toe Game](https://github.com/romina1831/tic-tac-toe-game)
 
-##  Purpose
+
+---
+
+### 📝 Todo App
+
+A desktop Todo List application built with **Python and PyQt5**.
+
+The application allows users to create tasks, assign due dates, mark tasks as completed, mark tasks as important, and delete tasks.
+
+**Features:**
+
+* Add New Tasks
+* Assign Due Dates
+* Mark Tasks as Completed
+* Mark Tasks as Important
+* Delete Tasks
+* Automatic Task Reordering
+* Calendar Dialog for Selecting Dates
+* Custom Task Widgets
+* GUI built with PyQt5 and Qt Designer
+
+**Technologies:** Python, PyQt5, Qt Designer
+
+**Concepts practiced:**
+
+* Classes and Objects
+* Custom PyQt5 Widgets
+* Signals and Slots
+* Event Handling
+* Layout Management
+* GUI Design
+* Working with Dates
+* Modular Project Structure
+
+**Repository:** [Todo App](https://github.com/romina1831/todo_app)
+
+
+---
+
+## Purpose
 
 These projects were created as part of my journey to strengthen my Python programming skills through hands-on practice.
 
-The projects gradually explore different areas, from basic Python programming and functions to Object-Oriented Programming and GUI development.
+The projects gradually explore different areas, from basic Python programming and functions to Object-Oriented Programming, problem-solving, and GUI development with PyQt5.
 
-##  Author
+## Author
 
 Created as part of my Python learning and practice journey.
