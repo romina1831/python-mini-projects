@@ -44,7 +44,7 @@ tic-tac-toe game/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/tic-tac-toe game.git
+git clone https://github.com/romina1831/tic-tac-toe game.git
 cd tic-tac-toe
 ```
 
@@ -73,7 +73,7 @@ python toe.py
 ## Screenshot
 
 <p align="center">
-  <img src="assets/screenshot.png" alt="Tic-Tac-Toe Screenshot" width="250">
+  <img src="assets/Screenshot.png" alt="Tic-Tac-Toe Screenshot" width="250">
 </p>
 
 ## Future Improvements

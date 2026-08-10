@@ -4,6 +4,12 @@ A simple desktop **Todo List application** built with **Python and PyQt5**.
 
 This project allows users to create tasks, assign due dates, mark tasks as completed, delete tasks, and mark important tasks with a star.
 
+## Screenshot
+
+<p align="center">
+  <img src="assets/todo.png" alt="todo_app" width="300">
+</p>
+
 ##  Demo
 
 A short demonstration of the Todo App:
@@ -31,7 +37,7 @@ When a task is added, it appears in the task list. Tasks can optionally have a d
 ##  Project Structure
 
 ```text
-todo-app/
+todo_app/
 │
 ├── todo_list.py
 ├── task_widget.py
@@ -44,6 +50,9 @@ todo-app/
 ├── icons/
 │   ├── icons8-star-48.png
 │   └── icons8-star-48 (1).png
+│
+├── assets/
+│   └── todo-app.png
 │
 └── README.md
 ```

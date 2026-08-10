@@ -44,8 +44,6 @@ The program allows users to control password length and choose which character t
 
 **Project folder:** [Password Generator](./password-generator)
 
-
-
 ---
 
 ### 🎮 Tic-Tac-Toe
@@ -102,6 +100,54 @@ The application allows users to create tasks, assign due dates, mark tasks as co
 
 **Project folder:** [Todo App](./todo_app)
 
+---
+
+### 🌐 Translator App
+
+A desktop translation application built with **Python and PyQt5**.
+
+The application provides a graphical interface for translating text between multiple languages, with additional speech-to-text, text-to-speech, translation history, and clipboard features.
+
+**Features:**
+
+* Translate text between multiple languages
+* Automatic source language detection
+* Select source and target languages
+* Display the detected language
+* Text-to-Speech for original and translated text
+* Speech-to-Text using a microphone
+* Save translation history
+* View previous translations
+* Store translation history using SQLite
+* Copy translated text to the clipboard
+* GUI built with PyQt5 and Qt Designer
+
+**Technologies:**
+
+* Python
+* PyQt5
+* Googletrans
+* SpeechRecognition
+* Pyttsx3
+* SQLite
+* Qt Designer
+
+**Concepts practiced:**
+
+* Classes and Objects
+* Signals and Slots
+* PyQt5 GUI Development
+* API/Library Integration
+* Language Detection
+* Text-to-Speech
+* Speech Recognition
+* SQLite Database Operations
+* Working with Multiple UI Files
+* Clipboard Operations
+* Exception Handling
+* Modular Project Structure
+
+**Project folder:** [Translator App](./translator%20app)
 
 ---
 
@@ -109,7 +155,7 @@ The application allows users to create tasks, assign due dates, mark tasks as co
 
 These projects were created as part of my journey to strengthen my Python programming skills through hands-on practice.
 
-The projects gradually explore different areas, from basic Python programming and functions to Object-Oriented Programming, problem-solving, and GUI development with PyQt5.
+The projects gradually explore different areas, from basic Python programming and functions to Object-Oriented Programming, problem-solving, database operations, external library integration, and GUI development with PyQt5.
 
 ## Author
 

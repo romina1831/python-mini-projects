@@ -1,0 +1,5 @@
+PyQt5==5.15.11
+pyttsx3==2.99
+googletrans==4.0.2
+SpeechRecognition==3.16.1
+PyAudio==0.2.14
