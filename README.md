@@ -20,7 +20,7 @@ A command-line Hangman game built with Python using **Object-Oriented Programmin
 * Random Selection
 * Basic OOP Design
 
-**Repository:** [Hangman Game](https://github.com/romina1831/hangman-game)
+**Project folder:** [Hangman Game](./hangman%20game)
 
 ---
 
@@ -42,7 +42,8 @@ The program allows users to control password length and choose which character t
 
 **Technologies:** Python, `random`, `string`
 
-**Repository:** [Password Generator](https://github.com/romina1831/password-generator)
+**Project folder:** [Password Generator](./password-generator)
+
 
 
 ---
@@ -64,8 +65,7 @@ The player plays as X against a computer opponent that can win when possible, bl
 
 **Technologies:** Python, PyQt5, Qt Designer
 
-**Repository:** [Tic Tac Toe Game](https://github.com/romina1831/tic-tac-toe-game)
-
+**Project folder:** [Tic-Tac-Toe](./tic-tac-toe%20game)
 
 ---
 
@@ -100,7 +100,7 @@ The application allows users to create tasks, assign due dates, mark tasks as co
 * Working with Dates
 * Modular Project Structure
 
-**Repository:** [Todo App](https://github.com/romina1831/todo_app)
+**Project folder:** [Todo App](./todo_app)
 
 
 ---

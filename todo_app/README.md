@@ -8,7 +8,7 @@ This project allows users to create tasks, assign due dates, mark tasks as compl
 
 A short demonstration of the Todo App:
 
-[▶️ Watch the Todo App Demo](demo/todo-app-demo.mp4)
+[▶ Watch the Todo App Demo](demo/todo-app-demo.mp4)
 
 ##  Features
 
